@@ -1,0 +1,36 @@
+{
+  "pair_name": "0_0211_0685687588_456EBY_N0072050ZCAM08245_0340LMJ02",
+  "left_source": "C:\\Users\\13117\\Desktop\\208-298\\ZL0_0211_0685687588_456EBY_N0072050ZCAM08245_0340LMJ02.png",
+  "right_source": "C:\\Users\\13117\\Desktop\\208-298\\ZR0_0211_0685687588_456EBY_N0072050ZCAM08245_0340LMJ02.png",
+  "nominal_focal": "34",
+  "focal_code_left": "0340",
+  "focal_code_right": "0340",
+  "calibration_json_source": "C:\\Users\\13117\\Desktop\\CODE\\stereo analysis\\mastcam_z_standard_json\\34.json",
+  "calibration_json_local": "calibration.json",
+  "distortion_json_source": "C:\\Users\\13117\\Desktop\\CODE\\stereo analysis\\mastcam_z_data.json",
+  "correction_mode": "pinhole",
+  "correction_applied": true,
+  "correction_note": "pinhole correction applied using k1/k2 from distortion_json or calibration.json; p1/p2/k3 were treated as 0 when not provided",
+  "image_width": 1648,
+  "image_height": 1200,
+  "intrinsics": {
+    "fx_left": 4660.810811,
+    "fy_left": 4660.810811,
+    "fx_right": 4664.864865,
+    "fy_right": 4664.864865,
+    "cx": 824.0,
+    "cy": 600.0,
+    "baseline_mm": 243.2
+  },
+  "distortion_source": {
+    "left": "distortion_json:left_camera/34",
+    "right": "distortion_json:right_camera/34"
+  },
+  "outputs": {
+    "left": "left.png",
+    "right": "right.png",
+    "left_corrected": "left_corrected.png",
+    "right_corrected": "right_corrected.png",
+    "calibration_json": "calibration.json"
+  }
+}

@@ -1,0 +1,13 @@
+{
+      "focal_length_nominal": "110",
+      "focal_left": 109.9,
+      "focal_right": 109.9,
+      "fx_left": 14851.351351,
+      "fy_left": 14851.351351,
+      "fx_right": 14851.351351,
+      "fy_right": 14851.351351,
+      "cx": 824.0,
+      "cy": 600.0,
+      "baseline_mm": 243.4,
+      "unit": "pixel (for f and c), mm (for baseline)"
+}

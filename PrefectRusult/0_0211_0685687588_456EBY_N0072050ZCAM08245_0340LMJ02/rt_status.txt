@@ -1,0 +1,7 @@
+pair_name=0_0211_0685687588_456EBY_N0072050ZCAM08245_0340LMJ02
+status=success
+image_variant=corrected
+calibration_json=data\0_0211_0685687588_456EBY_N0072050ZCAM08245_0340LMJ02\calibration.json
+message=R and T estimated successfully
+raw_match_count=25769
+inlier_count=24253

@@ -1,0 +1,453 @@
+{
+  "sample_name": "0_0211_0685687588_456EBY_N0072050ZCAM08245_0340LMJ02",
+  "folder": "C:\\Users\\13117\\Desktop\\CODE\\stereo analysis\\PrefectRusult\\0_0211_0685687588_456EBY_N0072050ZCAM08245_0340LMJ02",
+  "left_image": "C:\\Users\\13117\\Desktop\\CODE\\stereo analysis\\PrefectRusult\\0_0211_0685687588_456EBY_N0072050ZCAM08245_0340LMJ02\\rt_rectified_left.png",
+  "disparity_npy": "C:\\Users\\13117\\Desktop\\CODE\\stereo analysis\\PrefectRusult\\0_0211_0685687588_456EBY_N0072050ZCAM08245_0340LMJ02\\rt_disparity_map.npy",
+  "depth_npy": "C:\\Users\\13117\\Desktop\\CODE\\stereo analysis\\PrefectRusult\\0_0211_0685687588_456EBY_N0072050ZCAM08245_0340LMJ02\\rt_depth_map_m.npy",
+  "metric_unit": "mm",
+  "line_count": 26,
+  "lines": [
+    {
+      "id": 1,
+      "p1": [
+        291,
+        872
+      ],
+      "p2": [
+        317,
+        921
+      ],
+      "pixel_length": 55.47071299343465,
+      "metric_endpoint_mm": 47.9755697051838,
+      "metric_arc_mm": 60.76959828873305,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 2,
+      "p1": [
+        331,
+        917
+      ],
+      "p2": [
+        339,
+        928
+      ],
+      "pixel_length": 13.601470508735444,
+      "metric_endpoint_mm": 10.523395598220773,
+      "metric_arc_mm": 15.863181592001123,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 3,
+      "p1": [
+        353,
+        921
+      ],
+      "p2": [
+        363,
+        936
+      ],
+      "pixel_length": 18.027756377319946,
+      "metric_endpoint_mm": 12.713595649231728,
+      "metric_arc_mm": 16.681893084548598,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 4,
+      "p1": [
+        381,
+        938
+      ],
+      "p2": [
+        396,
+        952
+      ],
+      "pixel_length": 20.518284528683193,
+      "metric_endpoint_mm": 14.181904589668514,
+      "metric_arc_mm": 18.384892043990074,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 5,
+      "p1": [
+        533,
+        1139
+      ],
+      "p2": [
+        564,
+        1139
+      ],
+      "pixel_length": 31.0,
+      "metric_endpoint_mm": 16.873092539022448,
+      "metric_arc_mm": 17.612425976542305,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 6,
+      "p1": [
+        531,
+        487
+      ],
+      "p2": [
+        562,
+        520
+      ],
+      "pixel_length": 45.27692569068709,
+      "metric_endpoint_mm": 39.353127758961676,
+      "metric_arc_mm": 48.870504427471786,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 7,
+      "p1": [
+        593,
+        516
+      ],
+      "p2": [
+        652,
+        540
+      ],
+      "pixel_length": 63.694583757176716,
+      "metric_endpoint_mm": 48.865542963454494,
+      "metric_arc_mm": 60.05775529555788,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 8,
+      "p1": [
+        639,
+        549
+      ],
+      "p2": [
+        668,
+        571
+      ],
+      "pixel_length": 36.40054944640259,
+      "metric_endpoint_mm": 34.50304740842382,
+      "metric_arc_mm": 44.76092383748389,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 9,
+      "p1": [
+        786,
+        623
+      ],
+      "p2": [
+        813,
+        648
+      ],
+      "pixel_length": 36.796738985948195,
+      "metric_endpoint_mm": 31.788114028801864,
+      "metric_arc_mm": 48.701900967932616,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 10,
+      "p1": [
+        840,
+        646
+      ],
+      "p2": [
+        839,
+        674
+      ],
+      "pixel_length": 28.0178514522438,
+      "metric_endpoint_mm": 27.354711345250514,
+      "metric_arc_mm": 35.938568294380566,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 11,
+      "p1": [
+        817,
+        667
+      ],
+      "p2": [
+        824,
+        690
+      ],
+      "pixel_length": 24.041630560342615,
+      "metric_endpoint_mm": 27.044251602949274,
+      "metric_arc_mm": 35.34116981826881,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 12,
+      "p1": [
+        872,
+        694
+      ],
+      "p2": [
+        883,
+        732
+      ],
+      "pixel_length": 39.56008088970496,
+      "metric_endpoint_mm": 37.840622146804016,
+      "metric_arc_mm": 47.898813343751726,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 13,
+      "p1": [
+        919,
+        723
+      ],
+      "p2": [
+        947,
+        754
+      ],
+      "pixel_length": 41.773197148410844,
+      "metric_endpoint_mm": 31.785639278402403,
+      "metric_arc_mm": 42.96894490579286,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 14,
+      "p1": [
+        890,
+        754
+      ],
+      "p2": [
+        879,
+        771
+      ],
+      "pixel_length": 20.248456731316587,
+      "metric_endpoint_mm": 18.433261055635448,
+      "metric_arc_mm": 24.763798488373137,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 15,
+      "p1": [
+        921,
+        756
+      ],
+      "p2": [
+        938,
+        786
+      ],
+      "pixel_length": 34.48187929913333,
+      "metric_endpoint_mm": 31.52624455966581,
+      "metric_arc_mm": 44.85153802308473,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 16,
+      "p1": [
+        976,
+        782
+      ],
+      "p2": [
+        994,
+        809
+      ],
+      "pixel_length": 32.449961479175904,
+      "metric_endpoint_mm": 26.597274396328707,
+      "metric_arc_mm": 38.58279756190798,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 17,
+      "p1": [
+        932,
+        815
+      ],
+      "p2": [
+        923,
+        829
+      ],
+      "pixel_length": 16.64331697709324,
+      "metric_endpoint_mm": 12.173585088317978,
+      "metric_arc_mm": 17.965722953754984,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 18,
+      "p1": [
+        866,
+        819
+      ],
+      "p2": [
+        850,
+        851
+      ],
+      "pixel_length": 35.77708763999664,
+      "metric_endpoint_mm": 30.325782412672066,
+      "metric_arc_mm": 41.18359595117246,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 19,
+      "p1": [
+        1014,
+        972
+      ],
+      "p2": [
+        1038,
+        985
+      ],
+      "pixel_length": 27.294688127912362,
+      "metric_endpoint_mm": 16.487183953702367,
+      "metric_arc_mm": 25.996684165036744,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 20,
+      "p1": [
+        1084,
+        1018
+      ],
+      "p2": [
+        1097,
+        1044
+      ],
+      "pixel_length": 29.068883707497267,
+      "metric_endpoint_mm": 23.336983562917553,
+      "metric_arc_mm": 32.142899644880316,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 21,
+      "p1": [
+        1113,
+        1044
+      ],
+      "p2": [
+        1141,
+        1106
+      ],
+      "pixel_length": 68.0294054067798,
+      "metric_endpoint_mm": 51.822542892340586,
+      "metric_arc_mm": 66.53084344827737,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 22,
+      "p1": [
+        1152,
+        1104
+      ],
+      "p2": [
+        1185,
+        1155
+      ],
+      "pixel_length": 60.74537019394976,
+      "metric_endpoint_mm": 44.132449765852826,
+      "metric_arc_mm": 56.52637978205381,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 23,
+      "p1": [
+        1452,
+        542
+      ],
+      "p2": [
+        1430,
+        546
+      ],
+      "pixel_length": 22.360679774997898,
+      "metric_endpoint_mm": 14.826717189384581,
+      "metric_arc_mm": 17.86655856509328,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 24,
+      "p1": [
+        1414,
+        527
+      ],
+      "p2": [
+        1373,
+        533
+      ],
+      "pixel_length": 41.43669871020132,
+      "metric_endpoint_mm": 29.268516832522703,
+      "metric_arc_mm": 39.89136330276961,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 25,
+      "p1": [
+        1382,
+        549
+      ],
+      "p2": [
+        1333,
+        551
+      ],
+      "pixel_length": 49.040799340956916,
+      "metric_endpoint_mm": 31.10158710854125,
+      "metric_arc_mm": 37.332427122150975,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    },
+    {
+      "id": 26,
+      "p1": [
+        1335,
+        529
+      ],
+      "p2": [
+        1271,
+        537
+      ],
+      "pixel_length": 64.4980619863884,
+      "metric_endpoint_mm": 42.07594769353475,
+      "metric_arc_mm": 52.52154870752524,
+      "valid_depth_ratio": 1.0,
+      "sample_count": 120,
+      "valid_depth_count": 120
+    }
+  ]
+}
